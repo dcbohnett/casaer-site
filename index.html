@@ -150,6 +150,12 @@
   footer a:hover { color: var(--glow); }
 
   @media (max-width: 720px) {
+    /* Phones: a lighter hero image, shifted so the whole diver stays in frame. */
+    .hero::before {
+      background-image: url("https://images.unsplash.com/photo-1628630500614-1c8924c99c3e?auto=format&fit=crop&w=1600&q=70");
+      background-size: auto 125%;
+      background-position: 31% 100%;
+    }
     .gallery { grid-template-columns: 1fr; }
     .gallery figure { aspect-ratio: 4 / 3; }
   }
